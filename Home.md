@@ -17,7 +17,7 @@ Or just use your favorite search engine, there are many and more tutorials for G
 
 2. [Clone](http://git-scm.com/docs/git-clone) your fork.  
    You can copy the link from your fork's GitHub page.
-   The URL looks like 'git@github.com:[YOUR_USERNAME]/jlesc.github.io.git'.
+   The URL looks like `git@github.com:[YOUR_USERNAME]/jlesc.github.io.git`.
 
 3. [Checkout](http://git-scm.com/docs/git-checkout) the `source` branch.  
    :heavy_exclamation_mark: **Note:** You *never* directly modify the master branch.  
@@ -58,6 +58,7 @@ Then,
    copy&paste the URL from the GitHub page of your fork.
    It should look like `git@github.com:YOUR_USERNAME/jlesc.github.io.git`.
    If successful, you should see something that looks like
+
    ```
    Cloning into 'jlesc.github.io'...  
    remote: Counting objects: 1631, done.  
@@ -67,10 +68,12 @@ Then,
    Resolving deltas: 100% (814/814), done.   
    Checking connectivity... done.
    ```
+
 2. Create and checkout a new branch in which you will make your modifications:
    Type `git checkout -b feature/project-awesome`.
    This creates a new branch named *feature/project-awesome* and switches to it.
    You should see a message
+
    ```
    Switched to a new branch 'feature/project-awesome'
    ```
@@ -85,15 +88,16 @@ Then,
 4. *(this assumes you have set up your computer according to [[Testing Locally]])*  
    In order to see and test your changes, type
 
-       rvm use 2.2.1@jlescorg
+        rvm use 2.2.1@jlescorg
 
    and then
 
-       bundle exec jekyll serve --watch
+        bundle exec jekyll serve --watch
 
    in the root directory of your cloned repository.
    This will only work if you followed the steps under [[Testing locally]]!
    You will see some messages and, if your website is build successfully, something like
+
    ```
    Server address: http://127.0.0.1:4000/  
    Server running... press ctrl-c to stop.
@@ -111,20 +115,22 @@ Then,
 6. Add and commit your changes:
    To stage a new or modified file for commit, type
 
-       git add -A
+        git add -A
 
    **Note:** In Git, you will have to stage modified files before every commit (in contrast to SVN).
 
 7. After adding some changes, you can commit using
 
-       git commit -m "[projects] Project Awesome added
+        git commit -m "[projects] Project Awesome added
 
    You should see something like
+
    ```
   [feature/project-awesome ae27ce3] [project] Project Awesome added
    1 file changed, 14 insertions(+)
    create mode 100644 _projects/project-awesome.md
    ```
+
    You don't have to put all your changes into a single commit - on the contrary, it can be useful
    to commit many smaller changes.
    Just keep committing until you are satisfied with your modifications and additions.
@@ -133,12 +139,13 @@ Then,
    machine to GitHub:
    Type
 
-       git push -u origin feature/project-awesome
+        git push -u origin feature/project-awesome
 
    to push your new branch to your forked repository.
    You should see a message similar to the one you got when cloning plus a line like
+
    ```
-   * [new branch]      add_method_awesome -> add_method_awesome
+   * [new branch]      feature/project-awesome -> feature/project-awesome
    ```
 
 9. When you now visit your forked repository on GitHub, you should be able to see your just
@@ -167,12 +174,12 @@ Each of these topics has an own directory where to put new content and certain t
 |----------|-----------------------------------------|--------------------------|
 | Events   | [`_events_past`][events_past]           | `event_past_page`        |
 |          | [`_events_upcoming`][events_upcoming]   | `event_upcoming_page`    |
-| News     | [`_posts][posts]                        | `news_post`              |
+| News     | [`_posts`][posts]                       | `news_post`              |
 | Groups   | [`_groups`][groups]                     | `group_page`             |
 | Software | [`_software`][software]                 | `software_page`          |
 | Projects | [`_projects`][projects]                 | `project_page`           |
 
-Read about the short and few details on [[Creating New Pages or News]].
+Read about the short and few details on [[Creating Pages or News]].
 
 [events_past]: https://github.com/JLESC/jlesc.github.io/tree/source/_events_past
 [events_upcoming]: https://github.com/JLESC/jlesc.github.io/tree/source/_events_upcoming
