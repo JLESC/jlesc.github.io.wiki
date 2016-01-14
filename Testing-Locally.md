@@ -36,7 +36,7 @@ We recommend using [RVM](rvm.io) for setting up and managing the Ruby environmen
 First activate your local Ruby environment with `rvm use 2.2.1@jlescorg` unless its automatically
 activated when changing into the directory due to the `.ruby-version` and `.ruby-gemset` files.
 
-Then you can simply run `jekyll serve --watch` and it will build the site, serve it at
+Then you can simply run `bundle exec jekyll serve --watch` and it will build the site, serve it at
 [localhost:4000](http://localhost:4000) (or [127.0.0.1:4000](http://127.0.0.1:4000)) and update
 whenever you change some files for immediate inspection in your favourite browser.
 
