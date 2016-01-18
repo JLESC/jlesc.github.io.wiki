@@ -8,13 +8,13 @@ The site is ordered into a few general topics: **News**, **Events**, **Projects*
 
 Each of these topics has an own directory where to put new content and certain templates:
 
-| Topic    | Directory                               | Template                 |
-|----------|-----------------------------------------|--------------------------|
-| Events   | [`_events_past`][events_past]           | `event_past_page`        |
-|          | [`_events_upcoming`][events_upcoming]   | `event_upcoming_page`    |
-| News     | [`_posts`][posts]                       | `news_post`              |
-| Projects | [`_projects`][projects]                 | `project_page`           |
-| Software | [`_software`][software]                 | `software_page`          |
+| Topic    | Directory                               | Template                 |                                |
+|----------|-----------------------------------------|--------------------------|--------------------------------|
+| Events   | [`_events_past`][events_past]           | `event_past_page`        | [[Help|Adding-Pages#Events]]   |
+|          | [`_events_upcoming`][events_upcoming]   | `event_upcoming_page`    |                                |
+| News     | [`_posts`][posts]                       | `news_post`              | [[Help|Adding-Pages#News]]     |
+| Projects | [`_projects`][projects]                 | `project_page`           | [[Help|Adding-Pages#Projects]] |
+| Software | [`_software`][software]                 | `software_page`          | [[Help|Adding-Pages#Software]] |
 
 Read about the short and few details on [[Adding/Modifying Content]].
 
@@ -29,6 +29,9 @@ Read about the short and few details on [[Adding/Modifying Content]].
 
 [Jekyll](https://jekyllrb.com) and its plugins we are using expect certain conventions with respect
 to filenames, file content and file formats.
+
+This is just an overview of the most significant points.
+More details can be found [[here|Adding-Pages]].
 
 #### News Posts
 
