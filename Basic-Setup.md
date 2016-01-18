@@ -2,7 +2,7 @@ To contribute to the JLESC website, only a few very basic things are required on
 
 * Linux or _OSX_ operating system.
 
-  :heavy_exclamation_mark: Windows is not tested and will most likely mess things up. :heavy_exclamation_mark:
+  :exclamation: Windows is not tested and will most likely mess things up. :exclamation:
 
 * [Git](https://git-scm.com)
 
