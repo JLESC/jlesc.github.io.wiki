@@ -1,6 +1,6 @@
 For the casual Contributor
-- [[Home|Getting Started]]
-  - [[Setup|Basic Setup]]
+- [[Getting Started|Home]]
+  - [[Basic Setup]]
 
 For the future Maintainer
 - [[Deploying the Site]]
