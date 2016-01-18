@@ -1,33 +1,53 @@
-0. _GitHub_ account and Git basics
+This assumes, you have read and followed [[Basic Setup]].
 
-   1. If you don't have one yet, [create a GitHub account](https://github.com/join).
-      It's free and no hidden costs burried.
 
-   2. In case you have never used GIT before, a brief explanation of the very basics can be found
-      e.g. [here](http://dont-be-afraid-to-commit.readthedocs.org/en/latest/git/commandlinegit.html).
-      Or just use your favorite search engine, there are many and more tutorials for GIT out there.
+## Update Your Local Copy
 
-1. If this is the first time you are contributing to the website:
-   [Fork the repository](https://github.com/JLESC/jlesc.github.io/fork).
+Before you start editing, you should, by all means, update your local copy to contain all changes
+to the website added since you worked on your local copy the last time.
 
-   If you already forked the repository before, you may want to
-   [sync your fork](https://help.github.com/articles/syncing-a-fork/) now (be sure to sync both
-   your master and source branches).
+We assume, your are in the working directory of your local copy of the JLESC website (e.g. in
+`$HOME/projects/jlesc.github.io`)
 
-2. [Clone](http://git-scm.com/docs/git-clone) your fork.  
-   You can copy the link from your fork's GitHub page.
-   The URL looks like `git@github.com:[YOUR_USERNAME]/jlesc.github.io.git`.
 
-3. [Checkout](http://git-scm.com/docs/git-checkout) the `source` branch.  
-   :heavy_exclamation_mark: **Note:** You *never* directly modify the master branch.  
-   It is created automatically from the source branch.
-   If you do not see folders like e.g. *_methods* (with a preceding underline) you are probably in
-   the master branch.
+1. [Checkout](http://git-scm.com/docs/git-checkout) the `source` branch:
 
-4. [Create](http://git-scm.com/book/en/v2/Git-Branching-Basic-Branching-and-Merging) a feature
-   branch `feature/new-bibtex-refs` or `feature/typo-fix`
+        git checkout source
 
-5. Add new content, fix existing or add missing publications.
+   In case this command fails, you have unstashed changes laying around, which you should either
+   stash ([`git stash`](http://git-scm.com/docs/git-stash)) or drop completely
+   ([`git reset --hard`](http://git-scm.com/docs/git-reset), be careful with this command!).
+
+   If you do **not** see folders like e.g. *_assets*, *_projects*, etc. (with a preceding underscore)
+   you are probably in the `master` branch!
+
+2. Get all upstream changes:
+
+        git fetch --all --prune
+        git pull
+
+   This fetches all changesets from the main/upstream JLESC website repository to your local copy
+   and updates your checked out `source` branch to the latest _upstream_ state.
+
+
+## Starting Contributions
+
+Here we describe the recommended workflow of adding your changes to your copy/fork and getting them
+into the upstream repository and finaly onto the official website.
+
+We strongly encourage everybody to follow this workflow closely!
+
+From now on, it is assumed you are in your local copy (e.g. in `$HOME/projects/jlesc.github.io`)
+and it is up to date according to the procedure [above](#Update-Your-Local-Copy).
+
+1. [Create](http://git-scm.com/book/en/v2/Git-Branching-Basic-Branching-and-Merging) a _feature_
+   branch to contain your changes.  
+   Chose a descriptive but short name, e.g. `feature/my-latest-paper`, `feature/project-awesome` or
+   `fix/bibtex-typos`:
+
+        git checkout -b feature/my-latest-paper
+
+2. Add new content, fix existing or add missing publications:
 
     1. Read [[Creating Pages or News]].  
        If you are not familiar with markdown, just look at existing entries: It is easy.
@@ -36,12 +56,47 @@
        Adding a new or missing publication to the list is easy as adding a BibTeX entry to the
        BibTeX file.
 
-6. Read [[Testing Locally]] to see how you can view the website locally on your computer.
+3. [Add](http://git-scm.com/docs/git-add) your changes to Git and
+   [commit](http://git-scm.com/docs/git-commit) them as you go:
 
-7. [Add](http://git-scm.com/docs/git-add) and [commit](http://git-scm.com/docs/git-commit) your
-   changes, then [push](http://git-scm.com/docs/git-push) them to your forked repository on GitHub.
+        git add -A
+        git commit --signoff
 
-8. Create a [pull request](https://help.github.com/articles/using-pull-requests/) (PR) against the
-   [`source` branch](https://github.com/JLESC/jlesc.github.io/tree/source)
+   A text editor (defaults to `$EDITOR`) will open querying you to enter a short but descriptive
+   commit message.
 
-9. Wait for one of the admins to merge your PR and see your content online
+4. _(optional)_  
+   Read [[Testing Locally]] to see how you can view and test the website including your changes
+   locally on your computer.
+
+5. When you are done, [push](http://git-scm.com/docs/git-push) your branch with your changes to
+   your fork on _GitHub_:
+
+        git push -u myone feature/my-latest-paper
+
+6. Go to the [official JLESC website repository](https://github.com/JLESC/jlesc.github.io) while
+   being logged into _GitHub_.  
+   A notification should be displayed offering you to open a pull request (PR) from the branch you
+   just pushed onto the [`source` branch](https://github.com/JLESC/jlesc.github.io/tree/source).
+
+   In case no such notification pops up, you can create a pull request manually:
+
+   1. Go to your fork on _GitHub_.
+
+   2. Select your newly pushed branch.
+
+   3. Click '_New pull request_'
+
+   4. Review the changes and formulate a descriptive pull request subject and message.  
+      _GitHub_ will prefill it with a commit message.
+
+   5. Open the Pull Request by clicking on '_Create pull request_'.
+
+7. Wait for one of the admins to merge your PR and see your content online.
+
+   Meanwhile, [Travis](https://travis-ci.org/JLESC/jlesc.github.io/pull_requests) will try to build
+   the website containing your changes to ensure your changes did not break anything important.
+
+   Please, respond and follow any comments and remarks the admins do on your pull request.
+
+8. Thank you very much for your contribution! :+1:

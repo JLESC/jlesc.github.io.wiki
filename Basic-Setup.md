@@ -64,6 +64,10 @@ These steps are usually only required to be done once (unless you really mess so
    own fork (Git will know it as `myone`) to push your changes and additions to.
 
 
+As stated above, these steps should only be required once.
+To contribute, read on the [[Contributor's Workflow]].
+
+
 <hr />
 
 <a name="footnote-one">1</a>: In general it is also possible to add and modify the content without
