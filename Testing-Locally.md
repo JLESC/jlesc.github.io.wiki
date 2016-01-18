@@ -23,7 +23,7 @@ We recommend using [RVM](rvm.io) for setting up and managing the Ruby environmen
 
         bundle install
 
-5. once in a while run (i.e. every month or so):
+5. once in a while run (e.g. every month or when announced by maintainers):
 
         bundle update
         bundle clean --force

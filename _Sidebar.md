@@ -8,12 +8,12 @@
 ### For the Casual Contributor
 - [[Adding/Modifying Content]]
   - [[Markup Language]]
-  - [[YAML Front Matter|Adding-Pages#YAML-Front-Matter]]
-  - [[Publications|Adding-Modifying-Content#Publications]]
+  - [[YAML Front Matter|Adding-Pages#yaml-front-matter]]
+  - [[Publications|Adding-Modifying-Content#publications]]
   - [[Pages|Adding-Pages]]
-    - [[Events|Adding-Pages#Events]]
-    - [[Projects|Adding-Pages#Projects]]
-    - [[Software|Adding-Pages#Software]]
+    - [[Events|Adding-Pages#events]]
+    - [[Projects|Adding-Pages#projects]]
+    - [[Software|Adding-Pages#software]]
 - [[Testing Locally]]
 
 ### For the Maintainer
