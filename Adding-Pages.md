@@ -1,4 +1,8 @@
-## General Marks
+## YAML Front Matter
+
+All Markdown files have to start with a _YAML Front Matter_, a block of
+[YAML](https://en.wikipedia.org/wiki/YAML) formatted data encloused by lines of three dashes.
+
 
 ### Special YAML Entries
 
@@ -7,8 +11,10 @@ If you don't need one of the given YAML field, leave it empty or remove it.
 
 #### `subnavbar`
 Some pages have a `subnavbar` entry in their YAML header.
-This field is used as an identifier in the dropdown subnavigation.
+This field is used as an identifier in the dropdown subnavigation, such as used by the _Research_
+dropdown navigation.
 You will want to give a short unique identifier here.
+We strongly recommend using lower-case alpha-numeric words (i.e. no white spaces) only!
 
 
 #### `date` and `update`
@@ -23,18 +29,24 @@ where `+ZZZZ` is the time zone in `HHMM` notation relative to UTC.
 For DST (daylight saving time) in Europe/Berlin, this would be `+0200` and for DST in Los Angeles
 `-0700`.
 
+Applies to all posts and pages.
+
 
 #### `footer`
 
-A boolean value to specify, whether the date or update time should be visible at the end of the
-page.
+A boolean value to specify, whether the author, date of creation and date of last update should be
+visible at the end of the page.
+
+Applies mostly to news entries.
 
 
 #### `short_desc`
 
 Some pages can have a `short_desc` field.
-The text entered here will show up on the overview pages, e.g. for projects or groups.
+The text entered here will show up on the overview pages, e.g. for projects or software.
 
+
+<hr />
 
 ## News Post
 
@@ -53,6 +65,8 @@ separator has been used.
 [news_index]: http://jlesc.github.io/news/index.html
 
 
+<hr />
+
 ## Software Page
 
 Software pages, those which show up in `jlesc.github.io/software/`, reside in the
@@ -69,6 +83,8 @@ lead developer of that software.
 [software_template]: https://github.com/JLESC/jlesc.github.io/blob/source/_templates/software_page
 [software_index]: http://jlesc.github.io/software/index.html
 
+
+<hr />
 
 ## Event Page
 
@@ -97,22 +113,7 @@ That's it.
 [event_index]: http://jlesc.github.io/events/index.html
 
 
-## Group Page
-
-Group pages, those which show up in `jlesc.github.io/groups/`, reside in the [`_groups`][group_dir]
-folder.
-To add a new group, copy the [`group template`][group_template] into this folder, rename it to be a
-`.md` file and fill it with your content accordingly.
-It will automatically/-magically show up on the [groups index page][group_index].
-
-The `members` YAML field is a list of the group members, which will show up in the sidebar.
-Each member has a `name`, `email` and optional boolean flag to indicate, whether he or she is the
-corresponding member, i.e. group head.
-
-[group_dir]: https://github.com/JLESC/jlesc.github.io/tree/source/_groups
-[group_template]: https://github.com/JLESC/jlesc.github.io/blob/source/_templates/group_page
-[group_index]: http://jlesc.github.io/groups/index.html
-
+<hr />
 
 ## Project Page
 
