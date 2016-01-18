@@ -51,14 +51,20 @@ These steps are usually only required to be done once (unless you really mess so
 
         git clone git@github.com:JLESC/jlesc.github.io
         cd jlesc.github.io
+        git remote rename origin upstream
 
 5. Configure your personal fork:
 
         git remote add myone git@github.com:<YOUR_GITHUB_USERNAME>:jlesc.github.io
 
    Hopefully, it is obvious that you replace `<YOUR_GITHUB_USERNAME>` above with your actual
-   _GitHub_ username, i.e. [`torbjoernk`](@torbjoernk)
+   _GitHub_ username, i.e. [`torbjoernk`](https://github.com/torbjoernk)
 
+   You will use the _upstream_ repository (Git know it as `upstream`) to receive updates and your
+   own fork (Git will know it as `myone`) to push your changes and additions to.
+
+
+<hr />
 
 <a name="footnote-one">1</a>: In general it is also possible to add and modify the content without
   leaving _GitHub_ and the comfort of the web browser.
