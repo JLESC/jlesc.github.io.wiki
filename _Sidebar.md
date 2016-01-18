@@ -1,6 +1,8 @@
 ### For the casual Contributor
 - [[Getting Started|Home]]
   - [[Basic Setup]]
+  - [[Contributor's Workflow]]
+  - [[Structure and Orientation]]
 - [[Adding/Modifying Content]]
   - [[Markup Language]]
   - [[Publications|Adding/Modifying Content#Publications]]
