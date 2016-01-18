@@ -2,6 +2,7 @@
 - [[Getting Started|Home]]
   - [[Basic Setup]]
 - [[Adding/Modifying Content]]
+  - [[Markup Language]]
   - [[Publications|Adding/Modifying Content#Publications]]
   - [[Adding Pages|Pages]]
     - [[Events|Adding Pages#Events]]
@@ -11,6 +12,4 @@
 
 ### For the future Maintainer
 - [[Maintenance Basics]]
-- [[Adding/Modifying Assets]]
-  - [[Images|Adding/Modifying Assets#Images]]
 - [[Deploying the Site]]
