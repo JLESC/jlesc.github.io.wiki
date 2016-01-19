@@ -55,7 +55,7 @@ These steps are usually only required to be done once (unless you really mess so
 
 5. Configure your personal fork:
 
-        git remote add myone git@github.com:<YOUR_GITHUB_USERNAME>:jlesc.github.io
+        git remote add myone git@github.com:<YOUR_GITHUB_USERNAME>/jlesc.github.io
 
    Hopefully, it is obvious that you replace `<YOUR_GITHUB_USERNAME>` above with your actual
    _GitHub_ username, i.e. [`torbjoernk`](https://github.com/torbjoernk)
