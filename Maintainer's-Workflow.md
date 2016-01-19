@@ -41,13 +41,12 @@ We advice you to follow these steps closely to avoid future issues.
 
 2. Inspect the Build
 
-   1. **orange dot**
-
+   1. **orange dot**  
       Wait and keep reloading every few minutes.
+
       In general, it should not take _Travis_ more than two to three minutes to complete the build.
 
-   2. **red cross**
-
+   2. **red cross**  
       Inspect the build log for errors!
 
       On the PR's page you will find a link to _Travis_' output for further inspection.
@@ -55,8 +54,7 @@ We advice you to follow these steps closely to avoid future issues.
       Once you identified the error, comment on the PR and ask the contributor for a fix and stay
       tuned to help him/her out.
 
-   3. **green checkmark**
-
+   3. **green checkmark**  
       Inspect the build log for suspicious output!
 
       Never trust your contributors!
@@ -67,16 +65,16 @@ We now assume, the build has succeeded!
 
    1. Update all refs (make sure you have followed [point 2 of the preparations](#preparations):
 
-        git fetch --all --prune
+            git fetch --all --prune
 
    2. Checkout and update the `source` branch:
 
-        git checkout source
-        git pull
+            git checkout source
+            git pull
 
    3. Try-merge the PR:
 
-        git merge --no-commit --no-ff --log upstream/pr/<PR_NUMBER>
+            git merge --no-commit --no-ff --log upstream/pr/<PR_NUMBER>
 
       The `PR_NUMBER` is the issue number of the pull request as displayed by _GitHub_.
 
@@ -92,7 +90,7 @@ We now assume, the build has succeeded!
 
    5. Build, run and test the site locally:
 
-        bundle exec jekyll serve --watch --incremental --trace
+            bundle exec jekyll serve --watch --incremental --trace
 
       Open your browser at http://127.0.0.1:4000/.
 
@@ -103,18 +101,22 @@ We now assume, the build has succeeded!
 
       1. Everything's fine
 
-         Commit the merge:
+         1. Commit the merge:
 
-             git commit --signoff -S
+                  git commit --signoff -S
 
-         Adjust the first line of the merge commit message to match the following pattern:
+             Adjust the first line of the merge commit message to match the following pattern:
 
-         > merge PR #`<PR_NUMBER>` by @`<CONTRIBUTOR'S_GITHUB_USERNAME>`
+                  merge PR #<PR_NUMBER> by @<CONTRIBUTOR'S_GITHUB_USERNAME>
+
+          2. Push the `source` branch
+
+                  git push
 
       2. Contributor has to fix things and update the PR
 
          Abort the merge:
 
-             git merge --abort
+              git merge --abort
 
          This will reset your source branch.
