@@ -20,7 +20,7 @@ These steps are usually only required to be done once (unless you really mess so
 
 ### In the Web Browser
 
-1. [Get yourself a _GitHub_ account](https://github.com/join)
+1. [Get a _GitHub_ account.](https://github.com/join)
    It is free and no hidden costs are burried.
 
 2. Log into your _GitHub_ account.
