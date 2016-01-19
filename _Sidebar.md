@@ -18,4 +18,5 @@
 
 ### For the Maintainer
 - [[Maintenance Basics]]
+- [[Maintainer's Workflow]]
 - [[Deploying the Site]]
