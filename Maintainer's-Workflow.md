@@ -101,7 +101,14 @@ We now assume, the build has succeeded!
 
       1. Everything's fine
 
-         1. Commit the merge:
+         1. Make sure the contributor is listed in the
+            [`CONTRIBUTORS`](https://github.com/JLESC/jlesc.github.io/blob/source/CONTRIBUTORS)
+            file.
+
+            Also make sure, the [`.mailmap` file for Git](http://stacktoheap.com/blog/2013/01/06/using-mailmap-to-fix-authors-list-in-git/)
+            is up to date with respect to the contributor.
+
+         2. Commit the merge:
 
                   git commit --signoff -S
 
@@ -109,7 +116,7 @@ We now assume, the build has succeeded!
 
                   merge PR #<PR_NUMBER> by @<CONTRIBUTOR'S_GITHUB_USERNAME>
 
-          2. Push the `source` branch
+          3. Push the `source` branch
 
                   git push
 
