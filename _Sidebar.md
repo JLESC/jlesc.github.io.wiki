@@ -8,7 +8,7 @@
 ### For the Casual Contributor
 - [[Adding/Modifying Content]]
   - [[Markup Language]]
-  - [[YAML Front Matter|Adding-Pages#yaml-front-matter]]
+  - [[YAML Front Matter]]
   - [[Publications|Adding-Modifying-Content#publications]]
   - [[Pages|Adding-Pages]]
     - [[Events|Adding-Pages#event-page]]
