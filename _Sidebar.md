@@ -11,7 +11,7 @@
   - [[YAML Front Matter|Adding-Pages#yaml-front-matter]]
   - [[Publications|Adding-Modifying-Content#publications]]
   - [[Pages|Adding-Pages]]
-    - [[Events|Adding-Pages#events-page]]
+    - [[Events|Adding-Pages#event-page]]
     - [[Projects|Adding-Pages#project-page]]
     - [[Software|Adding-Pages#software-page]]
 - [[Testing Locally]]
