@@ -4,7 +4,8 @@ This assumes, you have read and followed [[Basic Setup]].
 ## Update Your Local Copy
 
 Before you start editing, you should, by all means, update your local copy to contain all changes
-to the website added since you worked on your local copy the last time.
+to the website added since you worked on your local copy the last time, i.e. pull the `source`
+branch from `upstream`.
 
 We assume, your are in the working directory of your local copy of the JLESC website (e.g. in
 `$HOME/projects/jlesc.github.io`)
@@ -26,14 +27,15 @@ We assume, your are in the working directory of your local copy of the JLESC web
         git fetch --all --prune
         git pull
 
-   This fetches all changesets from the main/upstream JLESC website repository to your local copy
-   and updates your checked out `source` branch to the latest _upstream_ state.
+   This fetches all changesets from the
+   [_upstream_ JLESC website repository](https://github.com/JLESC/jlesc.github.io) to your local
+   copy and updates your checked out `source` branch to the latest _upstream_ state.
 
 
 ## Starting Contributions
 
-Here we describe the recommended workflow of adding your changes to your copy/fork and getting them
-into the upstream repository and finaly onto the official website.
+Here we describe the recommended workflow of adding your changes to your fork and getting them
+into the upstream repository and finally onto the official website.
 
 We strongly encourage everybody to follow this workflow closely!
 
@@ -49,12 +51,15 @@ and it is up to date according to the procedure [above](#Update-Your-Local-Copy)
 
 2. Add new content, fix existing or add missing 
 
-    1. Read [[Adding Pages]].  
+    1. Make yourself familiar with _Markdown_ and the _Liquid_ template language used throught
+       this project: [[Adding/Modifying Content]].
+
+    2. Read [[Adding Pages]].  
        If you are not familiar with markdown, just look at existing entries: It is easy.
 
-    2. Read [[Adding Publications|Adding-Modifying-Content#publications]].  
-       Adding a new or missing publication to the list is easy as adding a BibTeX entry to the
-       BibTeX file.
+    3. Read [[Adding Publications|Adding-Modifying-Content#publications]].  
+       Adding a new or missing publication to the list is easy as adding a _BibTeX_ entry to the
+       _BibTeX_ file.
 
 3. [Add](http://git-scm.com/docs/git-add) your changes to Git and
    [commit](http://git-scm.com/docs/git-commit) them as you go:
@@ -62,8 +67,8 @@ and it is up to date according to the procedure [above](#Update-Your-Local-Copy)
         git add -A
         git commit --signoff
 
-   A text editor (defaults to `$EDITOR`) will open querying you to enter a short but descriptive
-   commit message.
+   A text editor (defaults to `$EDITOR`) will open querying you to enter a [short but descriptive
+   commit message](http://chris.beams.io/posts/git-commit/#seven-rules) (read this link!).
 
 4. _(optional)_  
    Read [[Testing Locally]] to see how you can view and test the website including your changes
@@ -72,7 +77,12 @@ and it is up to date according to the procedure [above](#Update-Your-Local-Copy)
 5. When you are done, [push](http://git-scm.com/docs/git-push) your branch with your changes to
    your fork on _GitHub_:
 
-        git push -u myone feature/my-latest-paper
+        git push -u my_fork feature/my-latest-paper
+
+   The `-u` flag will tell Git that the _remote tracking branch_ of the local `feature/my-last-paper`
+   branch is in the `my_fork` remote repository.
+   That way, you do not have to type it out each time you update this branch.
+   A simple `git push` while being on that branch locally will do.
 
 6. Go to the [official JLESC website repository](https://github.com/JLESC/jlesc.github.io) while
    being logged into _GitHub_.  
@@ -83,7 +93,7 @@ and it is up to date according to the procedure [above](#Update-Your-Local-Copy)
 
    1. Go to your fork on _GitHub_.
 
-   2. Select your newly pushed branch.
+   2. Select your newly pushed branch, e.g. `feature/my-latest-paper`
 
    3. Click '_New pull request_'
 
