@@ -55,13 +55,13 @@ These steps are usually only required to be done once (unless you really mess so
 
 5. Configure your personal fork:
 
-        git remote add myone git@github.com:<YOUR_GITHUB_USERNAME>/jlesc.github.io
+        git remote add my_fork git@github.com:<YOUR_GITHUB_USERNAME>/jlesc.github.io
 
    Hopefully, it is obvious that you replace `<YOUR_GITHUB_USERNAME>` above with your actual
    _GitHub_ username, i.e. [`torbjoernk`](https://github.com/torbjoernk)
 
    You will use the _upstream_ repository (Git know it as `upstream`) to receive updates and your
-   own fork (Git will know it as `myone`) to push your changes and additions to.
+   own fork (Git will know it as `my_fork`) to push your changes and additions to.
 
 
 As stated above, these steps should only be required once.
