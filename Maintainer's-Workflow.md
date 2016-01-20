@@ -15,7 +15,8 @@
           fetch = +refs/heads/*:refs/remotes/upstream/*
 
    The important part is the first `fetch`-line.
-   This allows you to checkout the changeset of a pull request locally.
+   This allows you to checkout the changeset of a pull request locally without adding the source
+   repository of the PR, i.e. the contributor's fork, as a remote.
 
 3. _(optional but handy)_  
    [Alias](https://git-scm.com/book/tr/v2/Git-Basics-Git-Aliases) `git fetch` to
@@ -74,7 +75,7 @@ We now assume, the build has succeeded!
 
    3. Try-merge the PR:
 
-            git merge --no-commit --no-ff --log upstream/pr/<PR_NUMBER>
+            git merge --no-commit --no-ff --log upstream/pr/<PR_NUMBER>/head
 
       The `PR_NUMBER` is the issue number of the pull request as displayed by _GitHub_.
 
