@@ -11,6 +11,14 @@ Websites produced by a static page generator, such as _Jekyll_, are served direc
 server.
 Thus, there is no additional server side software running, which needs to be kept up to date.
 
+In addition, editing content on a CMS based website requires setup and management of user accounts.
+In most cases there is no intrinsic way of reviewing modifications of account holders before them
+going public.
+
+With sticking to GitHub's pull requests, everybody (worldwide) can add content, however, only
+those pull requests accepted by the maintainers of the website repository will make its way onto
+the public website.
+
 
 ## Why _Jekyll_ and not <FOO>?
 

@@ -1,8 +1,27 @@
-### Publications
+## Markup Language
+
+### Markdown
+
+Every file ending with `.md` is called a _Markdown_ file.
+For a good introduction to this easy to learn and readable markup language see:
+[Mastering Markdown](https://guides.github.com/features/mastering-markdown/).
+Please note, that the
+[GitHub Flavoured Markdown extension](https://guides.github.com/features/mastering-markdown/#GitHub-flavored-markdown)
+is not supported.
+
+### Liquid Tags
+
+A couple of specific _Liquid_ templating tags and variables are available.
+These provide handy ways of including blocks of syntax highlighted code, including images or
+citing publications.
+See the page on [[Markup Language]] for details.
+
+
+## Publications
 
 Adding a new publication is as easy as adding another entry to a _BibTeX_ file.
 
-#### Steps for adding a new Publication
+### Steps for adding a new Publication
 
 The same steps apply as for adding new content.
 This [is described here](https://github.com/JLESC/jlesc.github.io/wiki).
