@@ -47,12 +47,12 @@ and it is up to date according to the procedure [above](#Update-Your-Local-Copy)
 
         git checkout -b feature/my-latest-paper
 
-2. Add new content, fix existing or add missing publications:
+2. Add new content, fix existing or add missing 
 
-    1. Read [[Creating Pages or News]].  
+    1. Read [[Adding Pages]].  
        If you are not familiar with markdown, just look at existing entries: It is easy.
 
-    2. Read [[Adding Publications]].  
+    2. Read [[Adding Publications|Adding-Modifying-Content#publications]].  
        Adding a new or missing publication to the list is easy as adding a BibTeX entry to the
        BibTeX file.
 
