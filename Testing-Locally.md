@@ -12,6 +12,12 @@ We recommend using [RVM](https://rvm.io) for setting up and managing the Ruby en
 
         rvm install ruby-2.2.1
 
+   **Caveat**: In case you have not the required access rights on your machine to install missing
+   packages, please run `rvm autolib fail` before the above command.
+   This will stop _RVM_ trying to install missing packages (e.g. _libyaml-dev_) and just print the
+   names of all missing packages.
+   Your system's admin should then be able to install the missing dependencies.
+
 3. prepare an environment (called _gemset_):
 
         rvm use 2.2.1
