@@ -6,8 +6,9 @@
 
 2. Add the pull request Git refs to your local Git clone.
 
-   In your local copy of the website (e.g. in `$HOME/projects/jlesc.github.io`) edit `.git/config`
-   and find the section for the `upstream` repository and adjust it to match the following:
+   In your local copy of the website (e.g. in `$HOME/projects/jlesc.github.io`), as you have set
+   up according to [[Basic Setup]], edit `.git/config` and find the section for the `upstream`
+   repository and adjust it to match the following:
 
         [remote "upstream"]
           url = git@github.com:JLESC/jlesc.github.io
@@ -35,6 +36,9 @@ Whenever some contributor creates and opens a pull request (PR), you - the maint
 jlesc.github.io - is asked for action! \*_hurray_\*
 We advice you to follow these steps closely to avoid future issues.
 
+0. Check, whether the contributor has followed the advised steps in "[[Contributor's Workflow]]"
+   including the naming of branches.
+
 1. Wait for _Travis_ to build and test the PR!
 
    You will see some basic information alongside the PR whether the build is currently running
@@ -61,6 +65,9 @@ We advice you to follow these steps closely to avoid future issues.
       Never trust your contributors!
 
 We now assume, the build has succeeded!
+
+:exclamation: Please, do **not** use _GitHub_'s offered '_merge_' link/button!
+_GitHub_'s UI has very limited merging capabilities! :exclamation: 
 
 3. On your computer
 
@@ -120,6 +127,9 @@ We now assume, the build has succeeded!
           3. Push the `source` branch
 
                   git push
+
+             The PR will automatically be closed by this push as _GitHub_ will recognize the changes
+             have been merged into the destination branch.
 
       2. Contributor has to fix things and update the PR
 
