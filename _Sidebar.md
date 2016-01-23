@@ -4,6 +4,7 @@
   - [[Contributor's Workflow]]
   - [[Structure and Orientation]]
 - [[Rationale]]
+- [[Troubleshooting]]
 
 ### For the Casual Contributor
 - [[Adding/Modifying Content]]
