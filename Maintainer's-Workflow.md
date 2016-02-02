@@ -71,7 +71,7 @@ _GitHub_'s UI has very limited merging capabilities! :exclamation:
 
 3. On your computer
 
-   1. Update all refs (make sure you have followed [point 2 of the preparations](#preparations):
+   1. Update all refs (see also [point 2 of the preparations](#preparations)):
 
             git fetch --all --prune
 
@@ -94,7 +94,7 @@ _GitHub_'s UI has very limited merging capabilities! :exclamation:
    4. Inspect the changelog and diff of all commits in the PR for any wanky lines!
 
       Minor typos or whitespace inconsistencies you should fix yourself.
-      Bigger issues you should report back to the contribtor by commenting on the PR.
+      Bigger issues you should report back to the contributor by commenting on the PR.
 
    5. Build, run and test the site locally:
 
