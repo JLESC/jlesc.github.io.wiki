@@ -29,12 +29,11 @@ We recommend using [RVM](https://rvm.io) for setting up and managing the Ruby en
 
         bundle install
 
-5. once in a while run (e.g. every month or when announced by maintainers):
+5. whenever your local `Gemfile.lock` differs from the one in the `source` branch, run:
 
-        bundle update
-        bundle clean --force
+        bundle install --clean
 
-   to pick up updates of the installed and dependent gems.
+   to pick up updates of the installed and dependent gems and removed unused.
 
 
 ## Testing Locally
