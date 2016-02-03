@@ -107,6 +107,11 @@ and it is up to date according to the procedure [above](#Update-Your-Local-Copy)
    Meanwhile, [Travis](https://travis-ci.org/JLESC/jlesc.github.io/pull_requests) will try to build
    the website containing your changes to ensure your changes did not break anything important.
 
+   Also, make sure the PR on GitHub is "green" as shown in the following
+   screenshot:
+
+   ![](images/pr_green.png)
+
    Please, respond and follow any comments and remarks the admins do on your pull request.
 
 8. Thank you very much for your contribution! :+1:
