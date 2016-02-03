@@ -46,7 +46,7 @@ The following steps are to be done in [[Step 2 of the Contributor's Workflow|Con
 
 A list of people participating in the JLESC program is shown on [this page](http://jlesc.github.io/about/people).
 To add yourself to this list is easy.
-Follow the same instructions as for all content, **make sure you have read and understand the [[Contributor's Workflow]]** and in [[Step 2 of the Contributor's Workflow|Contributor's Workflow#starting-contributions]] do the following:
+Follow the same instructions as for all content, **make sure you have read and understood the [[Contributor's Workflow]]** and in [[Step 2 of the Contributor's Workflow|Contributor's Workflow#starting-contributions]] do the following:
 
 1. open the file `_data/people.yml` in your favourite plain text editor
 
