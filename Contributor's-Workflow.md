@@ -112,6 +112,11 @@ and it is up to date according to the procedure [above](#Update-Your-Local-Copy)
 
    ![](images/pr_green.png)
 
+   In case your PR branch needs an update, _GitHub_ will tell you by offering a
+   notification and button to do so:
+
+   ![](images/pr_grey.png)
+
    Please, respond and follow any comments and remarks the admins do on your pull request.
 
 8. Thank you very much for your contribution! :+1:
