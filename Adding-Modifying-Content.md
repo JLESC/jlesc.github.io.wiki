@@ -24,7 +24,10 @@ Adding a new publication is as easy as adding another entry to a _BibTeX_ file.
 ### Steps for adding a new Publication
 
 The same steps apply as for adding new content.
-This [is described here](https://github.com/JLESC/jlesc.github.io/wiki).
+**Make sure you have read and understand the [[Contributor's Workflow]].**
+Especially, make sure, you have updated your local copy.
+
+The following steps are to be done in [[Step 2 of the Contributor's Workflow|Contributor's Workflow#starting-contributions]].
 
 1. open the file `_bibliography/jlesc.bib` in any UTF-8 capable text editor of your choice.
 
@@ -37,4 +40,4 @@ This [is described here](https://github.com/JLESC/jlesc.github.io/wiki).
 
 5. save the file (make sure it's encoded as UTF-8)
 
-[Continue with step 6 here](https://github.com/JLESC/jlesc.github.io/wiki).
+[[Continue with Step 3 of the Contributor's Workflow|Contributor's Workflow#starting-contributions]].
