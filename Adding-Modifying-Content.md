@@ -24,7 +24,7 @@ Adding a new publication is as easy as adding another entry to a _BibTeX_ file.
 ### Steps for adding a new Publication
 
 The same steps apply as for adding new content.
-**Make sure you have read and understand the [[Contributor's Workflow]].**
+**Make sure you have read and understood the [[Contributor's Workflow]].**
 Especially, make sure, you have updated your local copy.
 
 The following steps are to be done in [[Step 2 of the Contributor's Workflow|Contributor's Workflow#starting-contributions]].
