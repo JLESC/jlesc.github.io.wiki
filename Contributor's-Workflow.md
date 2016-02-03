@@ -117,6 +117,8 @@ and it is up to date according to the procedure [above](#Update-Your-Local-Copy)
 
    ![](images/pr_grey.png)
 
+   Just click on 'Update branch' and the admins will be able to merge your PR. 
+
    Please, respond and follow any comments and remarks the admins do on your pull request.
 
 8. Thank you very much for your contribution! :+1:
