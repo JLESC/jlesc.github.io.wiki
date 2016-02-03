@@ -27,11 +27,11 @@ The same steps apply as for adding new content.
 **Make sure you have read and understood the [[Contributor's Workflow]].**
 Especially, make sure, you have updated your local copy.
 
-The following steps are to be done in [[Step 2 of the Contributor's Workflow|Contributor's Workflow#starting-contributions]].
+The following steps are to be done in [[Step 2 of the Contributor's Workflow|Contributor's Workflow#add-content]].
 
 1. open the file `_bibliography/jlesc.bib` in any UTF-8 capable text editor of your choice.
 
-2. read the comments at the top of the file carefully
+2. read the comments at the top of the file carefully :exclamation:
 
 3. find the section of the year of the new publication
 
@@ -40,20 +40,21 @@ The following steps are to be done in [[Step 2 of the Contributor's Workflow|Con
 
 5. save the file (make sure it's encoded as UTF-8)
 
-[[Continue with Step 3 of the Contributor's Workflow|Contributor's Workflow#starting-contributions]].
+[[Continue with Step 3 of the Contributor's Workflow|Contributor's Workflow#commit-changes]].
 
 ## People
 
 A list of people participating in the JLESC program is shown on [this page](http://jlesc.github.io/about/people).
 To add yourself to this list is easy.
-Follow the same instructions as for all content, **make sure you have read and understood the [[Contributor's Workflow]]** and in [[Step 2 of the Contributor's Workflow|Contributor's Workflow#starting-contributions]] do the following:
+Follow the same instructions as for all content, **make sure you have read and understood the [[Contributor's Workflow]]**
+and in [[Step 2 of the Contributor's Workflow|Contributor's Workflow#add-content]] do the following:
 
 1. open the file `_data/people.yml` in your favourite plain text editor
 
-2. read the comment at the top of that file carefully
+2. read the comment at the top of that file carefully :exclamation:
 
 3. add the required block of YAML as the comment instructs you
 
 4. save the file (make sure it's encoded as UTF-8)
 
-[[Continue with Step 3 of the Contributor's Workflow|Contributor's Workflow#starting-contributions]].
+[[Continue with Step 3 of the Contributor's Workflow|Contributor's Workflow#commit-changes]].

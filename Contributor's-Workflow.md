@@ -49,19 +49,22 @@ and it is up to date according to the procedure [above](#Update-Your-Local-Copy)
 
         git checkout -b feature/my-latest-paper
 
-2. Add new content, fix existing or add missing 
+2. <a name="add-content"></a>Add new content, fix existing or add missing 
 
-    1. Make yourself familiar with _Markdown_ and the _Liquid_ template language used throught
-       this project: [[Adding/Modifying Content]].
+    1. Make yourself familiar with _Markdown_ and the _Liquid_ template language used throughout
+       this project: [[Adding/Modifying Content|Adding/Modifying Content#markdown-language]].
 
-    2. Read [[Adding Pages]].  
+    2. Read [[Adding Pages]], such as for a _project_, _software_ or _event_.  
        If you are not familiar with markdown, just look at existing entries: It is easy.
 
     3. Read [[Adding Publications|Adding-Modifying-Content#publications]].  
        Adding a new or missing publication to the list is easy as adding a _BibTeX_ entry to the
        _BibTeX_ file.
 
-3. [Add](http://git-scm.com/docs/git-add) your changes to Git and
+    4. Read [[Adding People|Adding-Modifying-Content#people]].  
+       Adding yourself to the list of participants.
+
+3. <a name="commit-changes"></a>[Add](http://git-scm.com/docs/git-add) your changes to Git and
    [commit](http://git-scm.com/docs/git-commit) them as you go:
 
         git add -A

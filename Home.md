@@ -8,15 +8,16 @@ with the [Markdown](https://en.wikipedia.org/wiki/Markdown) markup language have
 
 ### Really?
 Don't get afraid of the overwhelming number of additional documentation pages to the right.
-It all strips down to the following few and overseable steps:
+It all strips down to the following few and overseeable steps:
 
 1. Fork and clone the repository  
-   See [[Basic Setup]] and [[Contributor's Workflow]] for details.
+   see [[Basic Setup]] and [[Contributor's Workflow|Contributor's Workflow#preparations]] for details
 
 2. Add new or correct existing content  
-   See [[Adding/Modifying Content]] for details.
+   see [[Adding/Modifying Content]] for details
 
-3. Push your changes to your fork and open a pull request
+3. Push your changes to your fork and open a pull request.
+   see [[Step 3 ff. in Contributor's Workflow|Contributo's Workflow#commit-changes]]
 
 ## Ok?
 Please, read the [[Rationale]] for details on the choice for Ruby/Jekyll and this procedure.
