@@ -80,7 +80,7 @@ _GitHub_'s UI has very limited merging capabilities! :exclamation:
             git checkout source
             git pull
 
-   3. Try-merge the PR:
+   3. <a name="merge-pr"></a>Try-merge the PR:
 
             git merge --no-commit --no-ff --log upstream/pr/<PR_NUMBER>/head
 
