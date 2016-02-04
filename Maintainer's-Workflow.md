@@ -115,7 +115,7 @@ We now assume, the build has succeeded!
             git commit --signoff -S
             git push
 
-      :exclamation: In case the PR isn't fine yet, **ABORT THE MERGE**
+      :exclamation: In case the PR isn't fine yet or you have merged on _GitHub_, **ABORT THE MERGE**
 
             git merge --abort
 
