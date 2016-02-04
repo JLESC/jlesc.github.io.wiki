@@ -66,8 +66,7 @@ We advice you to follow these steps closely to avoid future issues.
 
 We now assume, the build has succeeded!
 
-:exclamation: We highly recommend you do **not** use _GitHub_'s offered '_merge_' link/button!
-You should only use it when you haven't access to your computer where Jekyll is setup and still want to merge a PR. :exclamation: 
+:exclamation: Before merging the PR, you should inspect and test it locally :exclamation: 
 
 3. On your computer
 
@@ -111,39 +110,13 @@ You should only use it when you haven't access to your computer where Jekyll is 
 
       Open your browser at http://127.0.0.1:4000/.
 
-   8. Commit or Abort
+   8. Merge or Comment
 
-      Depending on the outcome of the previous point, you either commit merged the PR or abort the
+      Go back to the PR's site on _GitHub_
+
+      Depending on the outcome of the previous point, you either merge the PR or abort the
       merge as the contributor has to fix some issues.
 
-      1. Everything's fine
+      1. Everything's fine, click that "_merge_" button.
 
-         1. Make sure the contributor is listed in the
-            [`CONTRIBUTORS`](https://github.com/JLESC/jlesc.github.io/blob/source/CONTRIBUTORS)
-            file.
-
-            Also make sure, the [`.mailmap` file for Git](http://stacktoheap.com/blog/2013/01/06/using-mailmap-to-fix-authors-list-in-git/)
-            is up to date with respect to the contributor.
-
-         2. Commit the merge:
-
-                  git commit --signoff -S
-
-             Adjust the first line of the merge commit message to match the following pattern:
-
-                  merge PR #<PR_NUMBER> by @<CONTRIBUTOR'S_GITHUB_USERNAME>
-
-          3. Push the `source` branch
-
-                  git push
-
-             The PR will automatically be closed by this push as _GitHub_ will recognize the changes
-             have been merged into the destination branch.
-
-      2. Contributor has to fix things and update the PR
-
-         :exclamation: Abort the merge:
-
-              git merge --abort
-
-         This will reset your source branch.
+      2. Contributor has to fix things and update the PR, tell him what to do by leaving a comment on the PR.
