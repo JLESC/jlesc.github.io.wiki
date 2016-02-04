@@ -66,8 +66,8 @@ We advice you to follow these steps closely to avoid future issues.
 
 We now assume, the build has succeeded!
 
-:exclamation: Please, do **not** use _GitHub_'s offered '_merge_' link/button!
-_GitHub_'s UI has very limited merging capabilities! :exclamation: 
+:exclamation: We highly recommend you do **not** use _GitHub_'s offered '_merge_' link/button!
+You should only use it when you haven't access to your computer where Jekyll is setup and still want to merge a PR. :exclamation: 
 
 3. On your computer
 
@@ -75,12 +75,21 @@ _GitHub_'s UI has very limited merging capabilities! :exclamation:
 
             git fetch --all --prune
 
-   2. Checkout and update the `source` branch:
+   2. Checkout the `source` branch:
 
             git checkout source
+
+   3. Make sure nothing lays around:
+
+            git status
+
+      Should tell you everything is clean.
+
+   4. Update the `source` branch:
+
             git pull
 
-   3. <a name="merge-pr"></a>Try-merge the PR:
+   5. <a name="merge-pr"></a>Try-merge the PR:
 
             git merge --no-commit --no-ff --log upstream/pr/<PR_NUMBER>/head
 
@@ -91,18 +100,18 @@ _GitHub_'s UI has very limited merging capabilities! :exclamation:
       Thus, you will be able to inspect the changes and potentially fix some minor issues not worth
       bothering the contributor with, e.g. minor whitespace mistakes in `_bibliography/jlesc.bib`.
 
-   4. Inspect the changelog and diff of all commits in the PR for any wanky lines!
+   6. Inspect the changelog and diff of all commits in the PR for any wanky lines!
 
       Minor typos or whitespace inconsistencies you should fix yourself.
       Bigger issues you should report back to the contributor by commenting on the PR.
 
-   5. Build, run and test the site locally:
+   7. Build, run and test the site locally:
 
             bundle exec jekyll serve --watch --incremental --trace
 
       Open your browser at http://127.0.0.1:4000/.
 
-   6. Commit or Abort
+   8. Commit or Abort
 
       Depending on the outcome of the previous point, you either commit merged the PR or abort the
       merge as the contributor has to fix some issues.
@@ -133,7 +142,7 @@ _GitHub_'s UI has very limited merging capabilities! :exclamation:
 
       2. Contributor has to fix things and update the PR
 
-         Abort the merge:
+         :exclamation: Abort the merge:
 
               git merge --abort
 
