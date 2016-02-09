@@ -27,11 +27,11 @@ We recommend using [RVM](https://rvm.io) for setting up and managing the Ruby en
 
 4. in the root of this repository on the `source` branch run:
 
-        bundle install
+        bundle install --without report
 
 5. whenever your local `Gemfile.lock` differs from the one in the `source` branch, run:
 
-        bundle install --clean
+        bundle install --without report --clean
 
    to pick up updates of the installed and dependent gems and removed unused.
 
