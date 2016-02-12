@@ -11,6 +11,10 @@ If this alone does not help, remember to update your gemset:
     bundle install --without report --clean
     bundle clean --force
 
+If you still get errors, try to remove the `_site` folder with
+    
+    rm -rf _site
+
 
 ## Liquid Exception: "\xE6" on US-ASCII
 
