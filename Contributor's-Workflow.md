@@ -41,9 +41,9 @@ From now on, **it is assumed you are in your local copy** (e.g. in `$HOME/projec
 
     1. Read [[Basic Editing Knowledge]] to make yourself familiar with _Markdown_ and the _Liquid_ template language used throughout this project.
 
-    2. Read [[Editing Content]], such as for a [[projects|Editing Projects]], [[software|Editing Software]], [[events|Editing Events]] or [[news|Editing News]].
+    2. Read [[Editing Content]], such as for a projects, software, events or news.
     
-    3. Read [[Editing Data]] to know about data available site-wide, such as [[people|Editing-Data#editing-people]].
+    3. Read [[Editing Data]] to know about data available site-wide, such as people.
 
     4. Read [[Editing Publications]] to add a new or missing publication.
 

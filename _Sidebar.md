@@ -21,7 +21,7 @@
     - [[News|Editing-Pages#editing-news]]
     - [[Events|Editing-Pages#editing-events]]
     - [[Projects|Editing-Pages#editing-projects]]
-    - [[Software|Editing-Software]]
+    - [[Software|Editing-Pages#editing-software]]
 - [[Testing Locally]]
 
 ### For the Maintainer

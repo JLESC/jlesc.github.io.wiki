@@ -9,11 +9,11 @@ Each of these topics has an own directory where new content is placed based on c
 
 | Topic    | Directory                               | Template                 |                           |
 |----------|-----------------------------------------|--------------------------|---------------------------|
-| Events   | [`_events_past`][events_past]           | `event_past_page`        | [[Help|Editing Events]]   |
-|          | [`_events_upcoming`][events_upcoming]   | `event_upcoming_page`    | [[Help|Editing Events]]   |
-| News     | [`_posts`][posts]                       | `news_post`              | [[Help|Editing News]]     |
-| Projects | [`_projects`][projects]                 | `project_page`           | [[Help|Editing Projects]] |
-| Software | [`_software`][software]                 | `software_page`          | [[Help|Editing Software]] |
+| Events   | [`_events_past`][events_past]           | `event_past_page`        | [[Help|Editing-Pages#editing-events]]   |
+|          | [`_events_upcoming`][events_upcoming]   | `event_upcoming_page`    | [[Help|Editing-Pages#editing-events]]   |
+| News     | [`_posts`][posts]                       | `news_post`              | [[Help|Editing-Pages#editing-news]]     |
+| Projects | [`_projects`][projects]                 | `project_page`           | [[Help|Editing-Pages#editing-projects]] |
+| Software | [`_software`][software]                 | `software_page`          | [[Help|Editing-Pages#editing-software]] |
 
 Read about the short and few details on [[Basic Editing Knowledge]].
 
