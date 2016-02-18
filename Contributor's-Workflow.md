@@ -1,4 +1,4 @@
-This assumes, you have read and followed [[Basic Setup]].
+**This assumes, you have read and followed [[Basic Setup]].**
 
 
 ## Update Your Local Copy
@@ -30,25 +30,22 @@ Here we describe the recommended workflow of adding your changes to your fork an
 
 We strongly encourage everybody to follow this workflow closely!
 
-From now on, it is assumed you are in your local copy (e.g. in `$HOME/projects/jlesc.github.io`) and it is up to date according to the procedure [above](#Update-Your-Local-Copy).
+From now on, **it is assumed you are in your local copy** (e.g. in `$HOME/projects/jlesc.github.io`) and **it is up to date** according to the procedure [above](#Update-Your-Local-Copy).
 
 1. [Create](http://git-scm.com/book/en/v2/Git-Branching-Basic-Branching-and-Merging) a _feature_ branch to contain your changes.  
-   Chose a descriptive but short name, e.g. `feature/my-latest-paper`, `feature/project-awesome` or `fix/bibtex-typos`:
+   Chose a **descriptive but short name**, e.g. `feature/my-latest-paper`, `feature/project-awesome` or `fix/bibtex-typos`:
 
         git checkout -b feature/my-latest-paper
 
-2. <a name="add-content"></a>Add new content, fix existing or add missing 
+2. <a name="add-content"></a>Add new content or fix existing.
 
-    1. Make yourself familiar with _Markdown_ and the _Liquid_ template language used throughout this project: [[Adding/Modifying Content|Adding/Modifying Content#markdown-language]].
+    1. Read [[Basic Editing Knowledge]] to make yourself familiar with _Markdown_ and the _Liquid_ template language used throughout this project.
 
-    2. Read [[Adding Pages]], such as for a _project_, _software_ or _event_.  
-       If you are not familiar with markdown, just look at existing entries: It is easy.
+    2. Read [[Editing Content]], such as for a [[projects|Editing Projects]], [[software|Editing Software]], [[events|Editing Events]] or [[news|Editing News]].
+    
+    3. Read [[Editing Data]] to know about data available site-wide, such as [[people|Editing-Data#editing-people]].
 
-    3. Read [[Adding Publications|Adding-Modifying-Content#publications]].  
-       Adding a new or missing publication to the list is easy as adding a _BibTeX_ entry to the _BibTeX_ file.
-
-    4. Read [[Adding People|Adding-Modifying-Content#people]].  
-       Adding yourself to the list of participants.
+    4. Read [[Editing Publications]] to add a new or missing publication.
 
 3. <a name="commit-changes"></a>[Add](http://git-scm.com/docs/git-add) your changes to Git and
    [commit](http://git-scm.com/docs/git-commit) them as you go:
@@ -56,7 +53,7 @@ From now on, it is assumed you are in your local copy (e.g. in `$HOME/projects/j
         git add -A
         git commit --signoff
 
-   A text editor (defaults to `$EDITOR`) will open querying you to enter a [short but descriptive commit message](http://chris.beams.io/posts/git-commit/#seven-rules) (read this link!).
+   A text editor (defaults to `$EDITOR`) will open querying you to enter a [short but descriptive commit message](http://chris.beams.io/posts/git-commit/#seven-rules) (**read this link!**).
 
 4. _(optional)_  
    Read [[Testing Locally]] to see how you can view and test the website including your changes locally on your computer.
@@ -81,7 +78,7 @@ From now on, it is assumed you are in your local copy (e.g. in `$HOME/projects/j
    3. Click '_New pull request_'
 
    4. Review the changes and formulate a descriptive pull request subject and message.  
-      _GitHub_ will prefill it with a commit message.
+      _GitHub_ will pre-fill it with a commit message.
 
    5. Open the Pull Request by clicking on '_Create pull request_'.
 
