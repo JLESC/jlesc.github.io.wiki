@@ -7,14 +7,19 @@
 - [[Troubleshooting]]
 
 ### For the Casual Contributor
-- [[Adding/Modifying Content]]
+- [[Basic Editing Knowledge]]
   - [[Markup Language]]
   - [[YAML Front Matter]]
-  - [[Publications|Adding-Modifying-Content#publications]]
-  - [[Pages|Adding-Pages]]
-    - [[Events|Adding-Pages#event-page]]
-    - [[Projects|Adding-Pages#project-page]]
-    - [[Software|Adding-Pages#software-page]]
+  - [[Conventions]]
+- [[Adding or Modifying Content|Editing-Content]]
+  - [[Various Data|Editing-Data]]
+    - [[People|Editing-People]]
+    - [[Visits|Editing-Visits]]
+    - [[Publications|Editing-Publications]]
+  - [[Pages|Editing-Pages]]
+    - [[Events|Editing-Events]]
+    - [[Projects|Editing-Projects]]
+    - [[Software|Editing-Software]]
 - [[Testing Locally]]
 
 ### For the Maintainer
