@@ -30,15 +30,11 @@ specialDelivery:  >
 ---
 ```
 
-**A general rule**: If you don't need one of the given YAML field, leave it empty or remove it.
+**Rule #1**: In case a page template provides a field with a value, don't change it!
+
+**Rule #2**: If you don't need one of the given YAML field, leave it empty or remove it.
 
 ## General Advice for Specific YAML Fields
-
-- <a title="yaml-subnavbar"></a>**`subnavbar`**  
-  Some pages have a `subnavbar` entry in their YAML header.
-  This field is used as an identifier in the dropdown subnavigation, such as used by the _Research_ dropdown navigation.
-  You will want to give a short unique identifier here.
-  We strongly recommend using lower-case alpha-numeric words (i.e. no white spaces) only!
 
 - <a title="yaml-datetime"></a>**`date` and `update`**  
   The `date` of a page is the datetime of its first creation and `update` should be set and updated to the current datetime whenever updates are made to that page.
