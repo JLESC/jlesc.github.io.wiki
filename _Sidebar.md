@@ -18,6 +18,7 @@
     - [[Visits|Editing Data#editing-visits]]
     - [[Publications|Editing-Publications]]
   - [[Pages|Editing-Pages]]
+    - [[News|Editing-News]]
     - [[Events|Editing-Events]]
     - [[Projects|Editing-Projects]]
     - [[Software|Editing-Software]]
