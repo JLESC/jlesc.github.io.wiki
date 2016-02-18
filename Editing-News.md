@@ -20,7 +20,7 @@ On the [news index][news_index] page only the teaser will be shown and the whole
   Stick to the [[date format|YAML-Front-Matter#yaml-datetime]].
 
 - **`author`**  
-  The person ID of the author of the news post as defined in the [[people database|Editing People]].
+  The person ID of the author of the news post as defined in the [[people database|Editing-Data#editing-people]].
 
 
 [news_dir]: https://github.com/JLESC/jlesc.github.io/tree/source/_posts
