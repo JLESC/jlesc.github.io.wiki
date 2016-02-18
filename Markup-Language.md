@@ -54,6 +54,7 @@ The image will only be resized when its width exceeds 1000px.
 To display a person defined in the [[_people database_ (`_data/people.yml`)|Editing-Data#editing-people]], use one of the following _Liquid_ tags matching your needs:
 
 | Rendered Output                          | Code                                    |
+|------------------------------------------|-----------------------------------------|
 | Given Names **Sur Names** (Affiliation)  | `{% person PERSON_ID %}`                |
 | Given Names **Sur Names**                | `{% person_noaffi PERSON_ID %}`         |
 | **Sur Names**, Given Names (Affiliation) | `{% person_inverse PERSON_ID %}`        |
