@@ -28,3 +28,4 @@
 - [[Maintenance Basics]]
 - [[Maintainer's Workflow]]
 - [[Deploying the Site]]
+- [[LaTeX Report Generator]]
