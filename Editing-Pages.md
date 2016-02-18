@@ -5,7 +5,7 @@ The events are split up into two groups: **upcoming** and **past**.
 ### Creating a New Event (_past_ or _upcoming_)
 
 To add a new event (_upcoming_ or _past_), copy the appropriate template ([`event past template`][event_past_template] or [`event past template`][event_past_template]) into the corresponding folder ([`_events_past`][event_past_dir] or [`_events_upcoming`][event_upcoming_dir]), rename it to be a `.md` file while complying with the [[naming convention|Structure-and-Orientation#convention]] and fill it with your content accordingly.
-It will automatically/-magically show up on the [events index page][event_index].
+It will auto~~matically~~magically show up on the [events index page][event_index].
 
 
 ### Moving an Event from `upcoming` to `past`
@@ -23,9 +23,19 @@ That's it.
 
 ## Editing News
 
-The template is in `_templates/news_post`.
-All instructions can be found in that template.
-Read them carefully to the very end.
+The most fife recent news will show up on the [front page][front_page].
+All news will show up on both the [news index page][news_index] and the [news archive][news_archive].
+
+**Before adding a new news post, read the source of the [`news_post` template][news_template] carefully.**
+
+To add a new news post, copy the [`news_post template`][news_template] into the [`_posts`][news_dir] folder, rename it to be a `.md` file while complying with the [[news post naming convention|Conventions#news]] and fill it with your content accordingly.
+It will auto~~matically~~magically show up on the [sites front page][front_page].
+
+[front_page]: https://jlesc.github.io
+[news_index]: https://jlesc.github.io/news/
+[news_archive]: https://jlesc.github.io/news/archive
+[news_template]: https://github.com/JLESC/jlesc.github.io/tree/source/_templates/news_post
+[news_dir]: https://github.com/JLESC/jlesc.github.io/tree/source/_posts
 
 
 ## Editing Projects
@@ -55,7 +65,7 @@ No follow the instructions in both the project file and the corresponding _BibTe
 
 ## Editing Software
 
-Software pages, those which show up in `jlesc.github.io/software/`, reside in the [`_software`][software_dir] folder.
+Software pages, those which show up on the [software index page][software_index], reside in the [`_software`][software_dir] folder.
 
 **Before adding a new software, read the source of the [`software_page` template][software_template] carefully.**
 
