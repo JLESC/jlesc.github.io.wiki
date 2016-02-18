@@ -5,6 +5,7 @@
 Every file ending with `.md` is called a _Markdown_ file.
 For a good introduction to this easy to learn and readable markup language see:
 [Mastering Markdown](https://guides.github.com/features/mastering-markdown/).
+
 Please note, that the [GitHub Flavoured Markdown extension](https://guides.github.com/features/mastering-markdown/#GitHub-flavored-markdown) **is not supported**.
 
 
