@@ -51,7 +51,7 @@ The image will only be resized when its width exceeds 1000px.
 
 ## People
 
-To display a person defined in the [[_people database_ (`_data/people.yml`)|Editing-Data#editing-people]], use one of the following _Liquid_ tags matching your needs:
+To display a person defined in the [[people database|Editing-Data#editing-people]] (`_data/people.yml`), use one of the following _Liquid_ tags matching your needs:
 
 | Rendered Output                          | Code                                    |
 |------------------------------------------|-----------------------------------------|
