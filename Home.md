@@ -12,7 +12,7 @@ It all strips down to the following few and overseeable steps:
    see [[Basic Setup]] and [[Contributor's Workflow|Contributor's Workflow#preparations]] for details
 
 2. Add new or correct existing content  
-   see [[Editing Content]] for details
+   see [[Basic Editing Knowledge]], [[Editing Data]] and [[Editing Pages]] for details
 
 3. Push your changes to your fork and open a pull request.  
    see [[Step 3 ff. in Contributor's Workflow|Contributor's Workflow#commit-changes]]
