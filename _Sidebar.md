@@ -1,4 +1,4 @@
-- [[Home]]
+[[Wiki's Home|Home]]
 
 ### For Everybody
 - [[Basic Setup]]
