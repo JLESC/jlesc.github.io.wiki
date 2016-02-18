@@ -1,7 +1,7 @@
 A small drawback of static site generators is the absence of a "real" database engine (e.g. relational DBs such as MySQL).  
 _Jekyll_ provides the use of a _data_ directory (`_data`) with custom database files in the YAML format.
 
-The content of each these files is accessible via [[_Liquid_ variables|Markup Language#liquid-variables]] `site.FILENAME`.
+The content of each these files is accessible via [[Liquid variables|Markup Language#liquid-variables]] `site.FILENAME`.
 
 Some of the databases are used for validation to prevent typos resulting in silent errors when building the site.
 This is mostly the case for the event categories (`_data/event_kind.yml`), people's positions (`_data/positions.yml`) and project statuses (`_data/project_statuses.yml`).  
