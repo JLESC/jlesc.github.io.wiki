@@ -18,9 +18,9 @@
     - [[Visits|Editing Data#editing-visits]]
     - [[Publications|Editing-Publications]]
   - [[Pages|Editing-Pages]]
-    - [[News|Editing-News]]
+    - [[News|Editing-Pages#editing-news]]
     - [[Events|Editing-Events]]
-    - [[Projects|Editing-Projects]]
+    - [[Projects|Editing-Pages#editing-projects]]
     - [[Software|Editing-Software]]
 - [[Testing Locally]]
 
