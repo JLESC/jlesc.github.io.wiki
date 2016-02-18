@@ -12,7 +12,7 @@
   - [[Markup Language]]
   - [[YAML Front Matter]]
   - [[Conventions]]
-- [[Editing Content]]
+- Editing Content
   - [[Various Data|Editing-Data]]
     - [[People|Editing Data#editing-people]]
     - [[Visits|Editing Data#editing-visits]]

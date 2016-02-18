@@ -29,7 +29,7 @@ All news will show up on both the [news index page][news_index] and the [news ar
 **Before adding a new news post, read the source of the [`news_post` template][news_template] carefully.**
 
 To add a new news post, copy the [`news_post template`][news_template] into the [`_posts`][news_dir] folder, rename it to be a `.md` file while complying with the [[news post naming convention|Conventions#news]] and fill it with your content accordingly.
-It will auto~~matically~~magically show up on the [sites front page][front_page].
+It will auto~~matically~~magically show up on the [site's front page][front_page].
 
 [front_page]: https://jlesc.github.io
 [news_index]: https://jlesc.github.io/news/
