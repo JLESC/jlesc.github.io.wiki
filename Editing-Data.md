@@ -17,7 +17,7 @@ These are the data files and their purpose:
 
 | File                            | Purpose |
 |---------------------------------|---------|
-| `_data/event_kind.yml`          | list of event categories used in an [[event's meta data|Editing Events]] |
+| `_data/event_kind.yml`          | list of event categories used in an [[event's meta data|Editing Pages#editing-events]] |
 | `_data/institutes.yml`          | list of institutes/partners in JLESC |
 | `_data/people.yml`              | database of [researcher participating in JLESC](#editing-people) including some meta information such as affiliation, position at home institute, research interests and email address |
 | `_data/positions.yml`           | list of valid positions of people at their home institute |

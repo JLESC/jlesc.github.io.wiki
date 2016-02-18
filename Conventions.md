@@ -16,7 +16,7 @@ The actual Markdown-formatted content follows after the header.
 [Jekyll](https://jekyllrb.com) and its plugins we are using expect certain conventions with respect to filenames, file content and file formats.
 
 This is just an overview of the most significant points.
-More details can be found in [[Basic Editing Knowledge]] and [[Editing Content]].
+More details can be found in [[Basic Editing Knowledge]] and [[Editing Pages]].
 
 ### News
 
