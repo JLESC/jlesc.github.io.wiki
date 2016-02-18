@@ -10,8 +10,8 @@ Please note, that the [GitHub Flavoured Markdown extension](https://guides.githu
 
 ## Templates
 
-In all files with a [[YAML front matter|YAML-Front-Matter]], a special template syntax can be used.
-The template engine used is called [Liquid](https://github.com/Shopify/liquid/wiki), which has been extended by a few tags specificaly handy for the JLESC website.
+In all files with a [[YAML front matter]], a special template syntax can be used.
+The template engine used is called [Liquid](https://github.com/Shopify/liquid/wiki), which has been extended by a few tags specifically handy for the JLESC website.
 
 _Liquid_ tags provide handy ways of including blocks of syntax highlighted code, images or citing publications.
 
