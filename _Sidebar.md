@@ -1,8 +1,9 @@
+- [[Home]]
+
 ### For Everybody
-- [[Getting Started|Home]]
-  - [[Basic Setup]]
-  - [[Contributor's Workflow]]
-  - [[Structure and Orientation]]
+- [[Basic Setup]]
+- [[Contributor's Workflow]]
+- [[Structure and Orientation]]
 - [[Rationale]]
 - [[Troubleshooting]]
 
@@ -11,7 +12,7 @@
   - [[Markup Language]]
   - [[YAML Front Matter]]
   - [[Conventions]]
-- [[Adding or Modifying Content|Editing-Content]]
+- [[Editing Content]]
   - [[Various Data|Editing-Data]]
     - [[People|Editing-People]]
     - [[Visits|Editing-Visits]]
