@@ -19,7 +19,7 @@
     - [[Publications|Editing-Publications]]
   - [[Pages|Editing-Pages]]
     - [[News|Editing-Pages#editing-news]]
-    - [[Events|Editing-Events]]
+    - [[Events|Editing-Pages#editing-events]]
     - [[Projects|Editing-Pages#editing-projects]]
     - [[Software|Editing-Software]]
 - [[Testing Locally]]
