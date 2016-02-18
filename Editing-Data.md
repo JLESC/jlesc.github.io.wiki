@@ -15,13 +15,13 @@ These are the data files and their purpose:
 
 | File                            | Purpose |
 |---------------------------------|---------|
-| `_data/event_kind.yml`          | each [[event|Editing Events]] has a category, which is shown as a small tag/label, such as "_Workshop_" or "_Summer School_". The IDs defined in this datafile are valid event categories. |
-| `_data/institutes.yml`          |  |
-| `_data/people.yml`              |  |
-| `_data/positions.yml`           |  |
-| `_data/project_states.yml`      |  |
-| `_data/topics.yml`              |  |
-| `_data/visits.yml`              |  |
+| `_data/event_kind.yml`          | list of event categories used in an [[event's meta data|Editing Events]] |
+| `_data/institutes.yml`          | list of institutes/partners in JLESC |
+| `_data/people.yml`              | database of [[researcher participating in JLESC|Editing People]] including some meta information such as affiliation, position at home institute, research interests and email address |
+| `_data/positions.yml`           | list of valid positions of people at their home institute |
+| `_data/project_states.yml`      | list of valid project states, such as "_in preparation_", "_running_" or "_finished_" |
+| `_data/topics.yml`              | list of official research topics/fields in JLESC |
+| `_data/visits.yml`              | database of [[research visits|Editing Visits]] from one _JLESCee_ to another _JLESCee_ |
 
 
 [yaml_syntax]: https://en.wikipedia.org/wiki/YAML#Newlines_folded
