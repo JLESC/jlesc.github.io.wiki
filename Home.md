@@ -1,10 +1,8 @@
 ## What?
-The JLESC website is a set of static HTML5 pages generated with a tool written in
-[Ruby](https://www.ruby-lang.org/en/) called [Jekyll](https://jekyllrb.com).
+The JLESC website is a set of static HTML5 pages generated with a tool written in [Ruby](https://www.ruby-lang.org/en/) called [Jekyll](https://jekyllrb.com).
 
 ## How?
-To add or modify the content of specific parts of the website, only a few plain text files written
-with the [Markdown](https://en.wikipedia.org/wiki/Markdown) markup language have to be edited.
+To add or modify the content of specific parts of the website, only a few plain text files written with the [Markdown](https://en.wikipedia.org/wiki/Markdown) markup language have to be edited.
 
 ### Really?
 Don't get afraid of the overwhelming number of additional documentation pages to the right.

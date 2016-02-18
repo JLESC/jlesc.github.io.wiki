@@ -1,5 +1,4 @@
-There is a specific structure to the sources of the website you need to understand before you can
-edit and add your own content.
+There is a specific structure to the sources of the website you need to understand before you can edit and add your own content.
 Most of the time, it should be fairly straight forward to wrap your head around it.
 
 ## Structure
@@ -27,16 +26,14 @@ Read about the short and few details on [[Adding/Modifying Content]].
 
 ## Conventions
 
-[Jekyll](https://jekyllrb.com) and its plugins we are using expect certain conventions with respect
-to filenames, file content and file formats.
+[Jekyll](https://jekyllrb.com) and its plugins we are using expect certain conventions with respect to filenames, file content and file formats.
 
 This is just an overview of the most significant points.
 More details can be found [[here|Adding-Pages]].
 
 #### News Posts
 
-The file name must start with a date of the form `YYYY-MM-DD` followed by the title in lowercase
-and simple dashes as word separation.
+The file name must start with a date of the form `YYYY-MM-DD` followed by the title in lowercase and simple dashes as word separation.
 The following are valid file names:
 
     2013-02-21-awesome-news.md
@@ -52,16 +49,13 @@ And these are **invalid** file names:
 
 #### Events (past and upcomming)
 
-Same rules apply as with [news posts](#News-Posts) with the exception to use the event's start date
-as the date for its file name.
+Same rules apply as with [news posts](#News-Posts) with the exception to use the event's start date as the date for its file name.
 
 
 ### Structure of Content Files
 
-All content files (those, which are of type `text/plain` and have the `.md` ending) have a
-[YAML](http://yaml.org/)-formatted header enclosed in two lines of three dashes.
+All content files (those, which are of type `text/plain` and have the `.md` ending) have a [YAML](http://yaml.org/)-formatted header enclosed in two lines of three dashes.
 
-This header provides all the basic meta information for the specific content, such as *Title*,
-*Author*, *Creation Date*, *Date of Last Update*, *Rendering Template*, etc.
+This header provides all the basic meta information for the specific content, such as *Title*, *Author*, *Creation Date*, *Date of Last Update*, *Rendering Template*, etc.
 
 The actual Markdown-formatted content follows after the header.

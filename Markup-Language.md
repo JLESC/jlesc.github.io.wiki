@@ -24,8 +24,7 @@ For cross-linking other posts and pages on this site, use the `post_url` tag:
 
 ## Cite and List Publications
 
-Any publications listed in the main _BibTeX_ file in `_bibliography/jlesc.bib` can be used for
-citation on all pages and posts.
+Any publications listed in the main _BibTeX_ file in `_bibliography/jlesc.bib` can be used for citation on all pages and posts.
 
     {% cite <IDENTIFIER> %}
 
@@ -39,15 +38,13 @@ To list all cited publications at the end of the page, add
     
 ## Images
 
-Images should be placed in the [`_assets/images`][assets_img_dir] folder to be processed by the
-[jekyll-assets plugin][jekyll_assets].
+Images should be placed in the [`_assets/images`][assets_img_dir] folder to be processed by the [jekyll-assets plugin][jekyll_assets].
 
 To include an image at a specific position on a post or page, use the _jekyll-assets_'s liquid tags:
 
     {% image 'kittens.png' %}
 
-For better looks and layout you might want to add specific CSS classes to the images as they are
-defined by [Twitter Bootstrap][twbs_images]:
+For better looks and layout you might want to add specific CSS classes to the images as they are defined by [Twitter Bootstrap][twbs_images]:
 
     {% image 'kittens.png' class:"img-fluid img-circle" %}
 
