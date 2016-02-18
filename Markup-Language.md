@@ -45,9 +45,19 @@ This will resize the image on-the-fly to a much smaller one (down to a width of 
 It will also create a link around the image, which will, when clicked, display a "lightbox" with the full-sized image.  
 That way, the full-sized image is only loaded by the web browser when the user actually clicks the image.
 
-*Note*, you can always use this `lightbox_image` tag, when you want the lightbox effect.
+**Note**, you can always use this `lightbox_image` tag, when you want the lightbox effect.
 The image will only be resized when its width exceeds 1000px.
 
+
+## People
+
+To display a person defined in the [[_people database_ (`_data/people.yml`)|Editing-Data#editing-people]], use one of the following _Liquid_ tags matching your needs:
+
+| Rendered Output                          | Code                                    |
+| Given Names **Sur Names** (Affiliation)  | `{% person PERSON_ID %}`                |
+| Given Names **Sur Names**                | `{% person_noaffi PERSON_ID %}`         |
+| **Sur Names**, Given Names (Affiliation) | `{% person_inverse PERSON_ID %}`        |
+| **Sur Names**, Given Names               | `{% person_noaffi_inverse PERSON_ID %}` |
 
 
 [liquid_for_designers]: https://github.com/Shopify/liquid/wiki/Liquid-for-Designers
