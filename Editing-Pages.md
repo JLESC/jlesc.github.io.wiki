@@ -10,7 +10,7 @@ It will auto~~matically~~magically show up on the [events index page][event_inde
 
 ### Moving an Event from `upcoming` to `past`
 
-Just move the `.md` file from [`_events_upcoming`][event_upcoming_dir] to [`_events_past`][event_past_dir] and change the `subnavbar` YAML field in it from `Upcoming` to `Past`.  
+Just move the corresponding `.md` file from [`_events_upcoming`][event_upcoming_dir] to [`_events_past`][event_past_dir].  
 That's it.
 
 
