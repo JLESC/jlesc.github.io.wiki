@@ -23,7 +23,7 @@ That's it.
 
 ## Editing News
 
-The most fife recent news will show up on the [front page][front_page].
+The most five recent news will show up on the [front page][front_page].
 All news will show up on both the [news index page][news_index] and the [news archive][news_archive].
 
 **Before adding a new news post, read the source of the [`news_post` template][news_template] carefully.**
