@@ -23,6 +23,3 @@ It all strips down to the following few and overseeable steps:
 
 ## Ok?
 Read the [[Rationale]] for details on the choice for Ruby/Jekyll and this procedure.
-
-## Please!
-:exclamation: Please, by all means, notify us when anything is unclear in this wiki or the in-source documentation!
