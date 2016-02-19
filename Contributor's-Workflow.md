@@ -45,7 +45,7 @@ From now on, **it is assumed you are in your local copy** (e.g. in `$HOME/projec
     1. Read [[Basic Editing Knowledge]] to make yourself familiar with _Markdown_ and the _Liquid_ template language used throughout this project.
 
     2. Read [[Editing Pages]] for editing a project, software, event or news post.
-    
+
     3. Read [[Editing Data]] to know about data available site-wide, such as people.
 
     4. Read [[Editing Publications]] to add a new or missing publication.
@@ -71,6 +71,8 @@ From now on, **it is assumed you are in your local copy** (e.g. in `$HOME/projec
 
 6. Go to the [official JLESC website repository](https://github.com/JLESC/jlesc.github.io) while being logged into _GitHub_.  
    A notification should be displayed offering you to open a pull request (PR) from the branch you just pushed onto the [`source` branch](https://github.com/JLESC/jlesc.github.io/tree/source).
+
+   ![](images/pr_new.png)
 
    In case no such notification pops up, you can create a pull request manually:
 
