@@ -3,9 +3,9 @@
 
 ## Update Your Local Copy
 
-Before you start editing, you should, by all means, update your local copy to contain all changes to the website added since you worked on your local copy the last time, i.e. pull the `source` branch from `upstream`.
+Before you start editing, you should, by all means, **always** update your local copy to contain all changes to the website added since you worked on your local copy the last time, i.e. pull the `source` branch from `upstream`.
 
-We assume, your are in the working directory of your local copy of the JLESC website (e.g. in `$HOME/projects/jlesc.github.io`)
+We assume, your are in the working directory of your local copy of the JLESC website (e.g. in `$HOME/projects/jlesc.github.io`), as you've set up in [[Step 2 ff. of Basic Setup|Basic-Setup#on-your-computer]]
 
 
 1. [Checkout](http://git-scm.com/docs/git-checkout) the `source` branch:
@@ -14,7 +14,7 @@ We assume, your are in the working directory of your local copy of the JLESC web
 
    In case this command fails, you have unstashed changes laying around, which you should either stash ([`git stash`](http://git-scm.com/docs/git-stash)) or drop completely ([`git reset --hard`](http://git-scm.com/docs/git-reset), be careful with this command!).
 
-   If you do **not** see folders like e.g. *_assets*, *_projects*, etc. (with a preceding underscore) you are probably in the `master` branch!
+   If you do **not** see folders like e.g. *_assets*, *_bibliography*, *_includes*, etc. (with a preceding underscore) you are probably on the `master` branch!
 
 2. Get all upstream changes:
 
@@ -29,6 +29,9 @@ We assume, your are in the working directory of your local copy of the JLESC web
 Here we describe the recommended workflow of adding your changes to your fork and getting them into the upstream repository and finally onto the official website.
 
 We strongly encourage everybody to follow this workflow closely!
+
+> **Never ever work and commit on the `source` branch directly**  
+> This will mess things up.
 
 From now on, **it is assumed you are in your local copy** (e.g. in `$HOME/projects/jlesc.github.io`) and **it is up to date** according to the procedure [above](#Update-Your-Local-Copy).
 
