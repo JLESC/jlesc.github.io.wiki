@@ -49,7 +49,7 @@ The curious can read more about the [[LaTeX Report Generator]].
 
 Adding a new project starts with two steps:
 
-1. Copy the [`project_page` template][project_template] to the [`_project` folder][project_dir] and rename it according to the scheme describe in the template's "_Hwo To Use This Template_"-comment.
+1. Copy the [`project_page` template][project_template] to the [`_project` folder][project_dir] and rename it according to the scheme describe in the template's "_How To Use This Template_"-comment.
 
 2. Copy the accompanying _BibTeX_ file for the project's external references to the [`_bibliography/externals` folder][bib_external_dir] and name it exactly as the project file. But with the file extension `.bib` instead of `.md`.
 
