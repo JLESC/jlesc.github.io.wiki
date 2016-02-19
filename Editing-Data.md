@@ -28,6 +28,12 @@ These are the data files and their purpose:
 
 ## Editing People
 
+The same steps apply as for adding new content.
+**Make sure you have read and understood the [[Contributor's Workflow]].**
+Especially, make sure, you have updated your local copy.
+
+The following steps are to be done in [[Step 2 of the Contributor's Workflow|Contributor's Workflow#add-content]], after you have switched onto a separate branch.
+
 1. Open the file `_data/people.yml` in your favourite text editor capable of highlighting YAML syntax.
 
 2. Read the comment at the top of the file very carefully.
@@ -36,8 +42,16 @@ These are the data files and their purpose:
 
 See the file `_data/positions.yml` for referencing a person's position at his or her home institute and the file `_data/institutes.yml` for referencing a person's affiliation.
 
+[[Continue with Step 3 of the Contributor's Workflow|Contributor's Workflow#commit-changes]].
+
 
 ## Editing Visits
+
+The same steps apply as for adding new content.
+**Make sure you have read and understood the [[Contributor's Workflow]].**
+Especially, make sure, you have updated your local copy.
+
+The following steps are to be done in [[Step 2 of the Contributor's Workflow|Contributor's Workflow#add-content]], after you have switched onto a separate branch.
 
 1. Open the file `_data/visits.yml` in your favourite text editor capable of highlighting YAML syntax.
 
@@ -46,6 +60,8 @@ See the file `_data/positions.yml` for referencing a person's position at his or
 3. Make your edits.
 
 See the file `_data/people.yml` for referencing the visitor and host.
+
+[[Continue with Step 3 of the Contributor's Workflow|Contributor's Workflow#commit-changes]].
 
 
 [yaml_syntax]: https://en.wikipedia.org/wiki/YAML#Newlines_folded
