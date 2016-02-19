@@ -6,7 +6,7 @@ The same steps apply as for adding new content.
 **Make sure you have read and understood the [[Contributor's Workflow]].**
 Especially, make sure, you have updated your local copy.
 
-The following steps are to be done in [[Step 2 of the Contributor's Workflow|Contributor's Workflow#add-content]].
+The following steps are to be done in [[Step 2 of the Contributor's Workflow|Contributor's Workflow#add-content]], after you have switched onto a separate branch.
 
 1. open the file `_bibliography/jlesc.bib` in any UTF-8 capable text editor of your choice.
 
