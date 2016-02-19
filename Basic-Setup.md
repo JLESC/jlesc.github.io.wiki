@@ -7,7 +7,7 @@ To contribute to the JLESC website, only a few very basic things are required on
 * [Git](https://git-scm.com)
 
 * your favourite plain text editor <sup>[1](#footnote-one)</sup>  
-  potentially with [Markdown](https://en.wikipedia.org/wiki/Markdown) support (i.e. syntax higlighting)
+  potentially with [Markdown](https://en.wikipedia.org/wiki/Markdown) and [YAML](https://en.wikipedia.org/wiki/YAML) support (i.e. syntax higlighting)
 
 For people contributing on a regular basis or handing in larger changes, we strongly recommend setting up a local environment to [[test the site locally|Testing Locally]].
 
