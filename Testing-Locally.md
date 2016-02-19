@@ -6,9 +6,13 @@ Disclaimer:
 You will need [Ruby](https://ruby-lang.org).
 We recommend using [RVM](https://rvm.io) for setting up and managing the Ruby environment for this site.
 
-1. install [RVM](https://rvm.io/)
+1. make sure to have [ImageMagick's command line tool](https://github.com/minimagick/minimagick#requirements) available on your machine
 
-2. install Ruby 2.2.1:
+   The `convert` tool is used to process larger images such as with the `lightbox_image` _Liquid_ [[tag|Markup-Language#images]]. 
+
+2. install [RVM](https://rvm.io/)
+
+3. install Ruby 2.2.1:
 
         rvm install ruby-2.2.1
 
@@ -16,20 +20,20 @@ We recommend using [RVM](https://rvm.io) for setting up and managing the Ruby en
    This will stop _RVM_ trying to install missing packages (e.g. _libyaml-dev_) and just print the names of all missing packages.
    Your system's admin should then be able to install the missing dependencies.
 
-3. prepare an environment (called _gemset_):
+4. prepare an environment (called _gemset_):
 
         rvm use 2.2.1
         rvm gemset create jlescorg
         rvm use 2.2.1@jlescorg
         gem install bundler
 
-4. in the root of this repository on the `source` branch run:
+5. in the root of this repository on the `source` branch run:
 
-        bundle install --without report
+        bundle install
 
-5. whenever your local `Gemfile.lock` differs from the one in the `source` branch, run:
+6. whenever your local `Gemfile.lock` differs from the one in the `source` branch, run:
 
-        bundle install --without report --clean
+        bundle install --clean
 
    to pick up updates of the installed and dependent gems and removed unused.
 
