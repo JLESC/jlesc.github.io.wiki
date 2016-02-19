@@ -53,7 +53,7 @@ Adding a new project starts with two steps:
 
 2. Copy the accompanying _BibTeX_ file for the project's external references to the [`_bibliography/externals` folder][bib_external_dir] and name it exactly as the project file. But with the file extension `.bib` instead of `.md`.
 
-No follow the instructions in both the project file and the corresponding _BibTeX_ file closely.
+Now follow the instructions in both the project file and the corresponding _BibTeX_ file closely.
 
 **Follow them both to the very end of the files!**
 
