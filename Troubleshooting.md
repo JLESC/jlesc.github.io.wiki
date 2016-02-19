@@ -1,3 +1,7 @@
+This is an unsorted list of common errors you may or may not encounter while contributing to the JLESC website.
+We hope, this is not getting any longer.
+Though, we will add further errors and their solutions, when we or you encounter any.
+
 ## Any error
 
 > Have you tried turning it off and on again?
