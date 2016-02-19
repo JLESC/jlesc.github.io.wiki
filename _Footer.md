@@ -1,1 +1,1 @@
-Please, by all means, notify us when anything is unclear in this wiki or the in-source documentation!
+Please, by all means, [notify us](https://github.com/JLESC/jlesc.github.io/issues/new) when anything is unclear in this wiki or the in-source documentation!
