@@ -12,7 +12,7 @@ It's probably best to explain with an example:
 
 Whenever a file (i.e. [`about/index.md`](https://github.com/JLESC/jlesc.github.io/blob/source/about/index.md)) defines the `page` layout in its [[YAML front matter]], `_layouts/page.html` is used.
 
-Here, "_used_" means, that the content of the file (i.e. everything below the YAML front matter) is set to the `page.html`'s `content` variable, thus inserted by _Liquid_ whereevery `{{ content }}` is used.
+Here, "_used_" means, that the content of the file (i.e. everything below the YAML front matter) is set to the `page.html`'s `content` variable, thus inserted by _Liquid_ wherever `{{ content }}` is used.
 Also all other _Liquid_ tags are evaluated, e.g. additional [_partials_](#partials) included and other variables' values inserted.
 
 In case the YAML front matter of the layout defines another layout (as in the case of `page.html`), the other layout is used and the fully extended content of the `page` layout is set to the `content` variable of the _outer_ layout, i.e. `default`.
