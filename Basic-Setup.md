@@ -18,7 +18,7 @@ These steps are usually only required to be done once (unless you really mess so
 
 ### In the Web Browser
 
-1. [Get a _GitHub_ account.](https://github.com/join)  
+1. [Get a _GitHub_ account.](https://github.com/join) (if you don't have one yet)  
    It is free and no hidden costs are burried.
 
 2. Log into your _GitHub_ account.  
@@ -31,21 +31,25 @@ These steps are usually only required to be done once (unless you really mess so
 
 ### On your Computer
 
-1. [Setup Git](https://help.github.com/articles/set-up-git/#setting-up-git)  
-   For the sake of clarity and to avoid confusion with your collegues, please use your real (full) name (as you do on papers) and your email address of your official JLESC affiliation (i.e. ANL, JSC, etc.)
-
-2. [Configure SSH](https://help.github.com/articles/generating-ssh-keys/)  
+1. [Configure SSH](https://help.github.com/articles/generating-ssh-keys/)  
    We strongly encourage people to use SSH and **NOT** HTTPS!
 
-3. Find yourself a nice place for the JLESC website repository to live in on your computer, e.g. `$HOME/projects`:
+2. Find yourself a nice place on your computer for the JLESC website repository to live in, e.g. `$HOME/projects`:
 
         cd $HOME/projects
 
-4. Clone the JLESC website repository:
+3. Clone the JLESC website repository:
 
         git clone git@github.com:JLESC/jlesc.github.io
         cd jlesc.github.io
         git remote rename origin upstream
+
+
+4. [Setup Git user name and email](https://help.github.com/articles/set-up-git/#setting-up-git)  
+   For the sake of clarity and to avoid confusion with your colleagues, please use your real (full) name (as you do on papers) and your email address of your official JLESC affiliation (i.e. ANL, JSC, etc.) for `user.name` and `user.email`:
+
+        git config --local user.name "Robert Speck"
+        git config --local user.email "r.speck@fz-juelich.de"
 
 5. Configure your personal fork:
 
