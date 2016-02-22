@@ -58,3 +58,12 @@ Another process on the system -- might be another Jekyll in another terminal ses
    Just add `--port 9000` to the command line starting _Jekyll_:
 
         bundle exec jekyll serve --watch --incremental --port 9000
+
+
+## _Travis_ is not building every PR / commit
+
+First, make sure none of the commits _Travis_ should build contains the string `[ci skip]` in its message.
+
+In addition, the communication between _GitHub_ and _Travis_ might have hiccups. This happens from time to time.
+
+For details on how to inspect this, see [@torbjoernk's comment some time ago](https://github.com/JLESC/jlesc.github.io/issues/101#issuecomment-186131798).
