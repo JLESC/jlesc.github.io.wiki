@@ -6,7 +6,7 @@ To add or modify the content of specific parts of the website, only a few plain 
 
 There is one general rule for getting into editing:
 
-> Read the source, Luke!
+> [Read the source, Luke!](http://blog.codinghorror.com/learn-to-read-the-source-luke/)
 
 ### Really?
 Don't get afraid of the overwhelming number of additional documentation pages to the right.
