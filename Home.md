@@ -10,7 +10,7 @@ There is one general rule for getting into editing:
 
 ### Really?
 Don't get afraid of the overwhelming number of additional documentation pages to the right.
-It all strips down to the following few and overseeable steps:
+It all comes down to the following three steps:
 
 1. Fork and clone the repository  
    first read [[Basic Setup]] and continue with [[Contributor's Workflow|Contributor's Workflow#preparations]] for details
