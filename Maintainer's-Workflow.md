@@ -98,21 +98,13 @@ We now assume, the build has succeeded!
 
       Open your browser at http://127.0.0.1:4000/.
 
-   8. Assuming everything's fine, now either commit the merge locally and push it to _GitHub_ or merge it on _GitHub_ itself (see 4.i):
+   8. Assuming everything's fine, now either commit the merge locally and push it to _GitHub_:
 
             git commit --signoff -S
             git push
 
-      :exclamation: In case the PR isn't fine yet or you have merged on _GitHub_, **ABORT THE MERGE**
+      :exclamation: In case the PR isn't fine yet, **ABORT THE MERGE**
 
             git merge --abort
 
-4. Go back to the PR's site on _GitHub_
-
-   1. Merge or Comment
-
-      Depending on the outcome of the previous point, you either merge the PR or abort the merge as the contributor has to fix some issues.
-
-      1. Everything's fine, click that "_merge_" button.
-
-      2. Contributor has to fix things and update the PR, tell him what to do by leaving a comment on the PR.
+      and contact the contributor or leave him/her a comment within the PR.
