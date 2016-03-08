@@ -82,10 +82,12 @@ From now on, **it is assumed you are in your local copy** (e.g. in `$HOME/projec
 
    3. Click '_New pull request_'
 
-   4. Review the changes and formulate a descriptive pull request subject and message.  
+   4. Double-check that the _base fork_ (the one mentioned first) is `JLESC/jlesc.github.io`, the _base_ is `source` while the _head fork_ is your fork and _compare_ is your feature branch you want to being merged.
+
+   5. Review the changes and formulate a descriptive pull request subject and message.  
       _GitHub_ will pre-fill it with a commit message.
 
-   5. Open the Pull Request by clicking on '_Create pull request_'.
+   6. Open the Pull Request by clicking on '_Create pull request_'.
 
 7. Wait for one of the admins to merge your PR and see your content online.
 
