@@ -10,7 +10,7 @@ There is one general rule for getting into editing:
 
 ### Really?
 Don't get afraid of the overwhelming number of additional documentation pages to the right.
-It all comes down to the following three steps:
+It all comes down to this: create a pull request and wait for a maintainer to approve. If you do not know how to do that, here are the three basic steps to follow:
 
 1. Fork and clone the repository  
    first read [[Basic Setup]] and continue with [[Contributor's Workflow|Contributor's Workflow#preparations]] for details
