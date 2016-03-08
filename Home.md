@@ -21,5 +21,7 @@ It all comes down to this: create a pull request and wait for a maintainer to ap
 3. Push your changes to your fork and open a pull request.  
    see [[Step 3 ff. in Contributor's Workflow|Contributor's Workflow#commit-changes]]
 
+There is also a comprehensive guide from GitHub on [sending pull requests](https://help.github.com/articles/using-pull-requests).
+
 ## Ok?
 Read the [[Rationale]] for details on the choice for Ruby/Jekyll and this procedure.
