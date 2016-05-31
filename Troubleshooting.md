@@ -20,6 +20,22 @@ If you still get errors, try to remove the `_site` folder with
     rm -rf _site
 
 
+## Liquid Exception: "undefined method destroy!' for nil:NilClass in ..."
+
+In case you get something like 
+
+```
+Configuration file: /path/to/jlesc.github.io/_config.yml
+            Source: /path/to/jlesc.github.io
+       Destination: /path/to/jlesc.github.io/_site
+ Incremental build: disabled. Enable with --incremental
+      Generating... undefined methoddestroy!' for nil:NilClass
+Liquid Exception: undefined method destroy!' for nil:NilClass in .../jlesc.github.io/_events_past/2015-06-29-3rd-jlesc-workshop/schedule.html
+jekyll 3.1.1 | Error: undefined methoddestroy!' for nil:NilClass`
+```
+when running `jekyll serve --watch` during local testing, this could be related to a missing/corrupt installation of [ImageMagick's command line tool](http://www.imagemagick.org/script/command-line-tools.php). Try to (re)install it!
+
+
 ## Liquid Exception: "\xE6" on US-ASCII
 
 In case you get something like the following output when running _Jekyll_:
