@@ -48,8 +48,8 @@ These steps are usually only required to be done once (unless you really mess so
 4. [Setup Git user name and email](https://help.github.com/articles/set-up-git/#setting-up-git)  
    For the sake of clarity and to avoid confusion with your colleagues, please use your real (full) name (as you do on papers) and your email address of your official JLESC affiliation (i.e. ANL, JSC, etc.) for `user.name` and `user.email`:
 
-        git config --local user.name "Robert Speck"
-        git config --local user.email "r.speck@fz-juelich.de"
+        git config --local user.name "John Doe"
+        git config --local user.email "jd@my-affiliation.org"
 
 5. Configure your personal fork:
 
