@@ -1,6 +1,6 @@
 # NEW: Edit your page online 
 
-If you want to update an already existing page, you **do not** need to follow the standard Github procedure. Instead, simply [browse the code](https://github.com/JLESC/jlesc.github.io) online to find the file you want to edit and click on `Edit this file` (pencil in the upper right corner of the file viewer). Find out more here: https://help.github.com/articles/editing-files-in-your-repository. Dead simple, no more pull, branch, edit, add, commit, pull request. 
+If you want to update an already existing page, you **do not** need to follow the standard Github procedure. Instead, simply [browse the code](https://github.com/JLESC/jlesc.github.io) online to find the file you want to edit and click on `Edit this file` (pencil in the upper right corner of the file viewer). Find out more here: https://help.github.com/articles/editing-files-in-your-repository. Dead simple, no more pull, branch, edit, add, commit, pull request. Note that your changes are still reviewed by a moderator, though.
 
 However, this applies only if the file (e.g. the [project](https://github.com/JLESC/jlesc.github.io/tree/source/_projects) or the people's [database](https://github.com/JLESC/jlesc.github.io/blob/source/_data/people.yml)) already exists. Otherwise, proceed with the guides provided here/below. 
 
