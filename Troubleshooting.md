@@ -55,7 +55,7 @@ then your `LC_ALL` environment variable is set to some non-unicode value, e.g. `
 **Solution**: Make sure your _locale_ environment variables (i.e. `LC_ALL`, `LANG`, `LANGUAGE` and `LC_CTYPE`) are all set to a `UTF-8` variant, e.g. `en_US.UTF-8` or `de_DE.UTF-8`.  
 You can inspect the value simply by printing out these variables: `printenv | grep -E '(LC_ALL|LANG|LANGUAGE|LC_CTYPE)'`
 
-For bash-compliant shells this can be done with `export LC_ALL=en_US.UTF-8` as a separate command before running _Jekyll_ or command specific by prepending the _Jekyll_ command: `LC_ALL=en_US.UF-8 jekyll serve --watch`.
+For bash-compliant shells this can be done with `export LC_ALL=en_US.UTF-8` as a separate command before running _Jekyll_ or command specific by prepending the _Jekyll_ command: `LC_ALL=en_US.UTF-8 jekyll serve --watch`.
 
 
 ## Error: Address already in use - bind(2) for 127.0.0.1:4000
